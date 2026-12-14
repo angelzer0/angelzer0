@@ -1,6 +1,6 @@
 <div align="left" style="border: 2px solid #333; padding: 20px; border-radius: 10px;">
 
-  <h1>Hi 👋, soy Ángel Torres</h1>
+  <h1>Hola 👋, soy Ángel Torres</h1>
   <h3>Software Engineer | Backend</h3>
 
   <p>
