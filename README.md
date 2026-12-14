@@ -9,23 +9,6 @@
     arquitecturas de microservicios y mensajería con Kafka.
   </p>
 
-  <h2>🚀 Stack Tecnológico</h2>
-
-  <h4>Frontend</h4>
-  <img src="https://skillicons.dev/icons?i=angular,bootstrap,typescript,javascript,html,css" alt="Frontend Skills">
-
-  <h4>Backend</h4>
-  <img src="https://skillicons.dev/icons?i=java,spring,kafka" alt="Backend Skills">
-
-  <h4>Bases de Datos</h4>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Database Skills">
-
-  <h4>Testing & Build</h4>
-  <img src="https://skillicons.dev/icons?i=maven,gradle,git,gitlab" alt="Testing & Build Skills">
-
-  <h4>Cloud & DevOps</h4>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws" alt="Cloud Skills">
-
   <h2>📫 Contacto</h2>
   <p>
     📍 Sevilla, España &nbsp;|&nbsp;
